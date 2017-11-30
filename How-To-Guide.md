@@ -12,7 +12,7 @@ Download and install the latest Easyminer from here: https://github.com/Groestlc
 
 When you first open the Easyminer, you will be greeted with a Starting Guide. This guide will try and find an Electrum installation and get your key. It will also try and detect what type of graphics card you have (NVidia/AMD), if no graphics card is found, it will select CPU mining. There is also a small disclaimer regarding the antivirus as mentioned above.
 
-Press continue and the main mining window will appear, if it has detected your address and graphics cards correctly, you can press **'Start Mining'**, otherwise enter in these details manually. By default it will mine to the fastest address at Dwarfpool  (due to no sign-up required), but you can change this in the advanced options. 
+Press continue and the main mining window will appear, if it has detected your address and graphics cards correctly, you can press **'Start Mining'**, otherwise enter in these details manually. By default it will mine to the fastest address at Dwarfpool  (due to no sign-up required), but you can change this in the advanced options (**Note: The 'statum+tcp://' part of the custom pool address is not required, but can be entered**).
 
 
 Developed by Groestlcoin Community Member Yokomoko.
